@@ -4,6 +4,7 @@ members = [
     "crates/tams",
     "crates/tams-core",
     "crates/tams-client",
+    "crates/tams-cli",
 ]
 
 [workspace.package]
