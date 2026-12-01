@@ -1,0 +1,21 @@
+[package]
+name = "tams-cli"
+version = "0.1.0"
+description = "CLI for exercising a TAMS store"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "tams"
+path = "src/main.rs"
+
+[dependencies]
+tams = { path = "../tams" }
+clap = { version = "4", features = ["derive"] }
+tokio = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+anyhow = { workspace = true }
