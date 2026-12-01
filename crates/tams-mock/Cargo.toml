@@ -1,0 +1,19 @@
+[package]
+name = "tams-mock"
+version = "0.1.0"
+description = "In-process TAMS mock server for testing the client"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "tams-mock"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { workspace = true }
+axum = "0.7"
+serde_json = { workspace = true }
+uuid = { workspace = true }
